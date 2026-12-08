@@ -4,92 +4,86 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>lolblg — Indie Developer & Tool Builder</title>
-<meta name="description" content="lolblg is an indie developer building small, useful web tools: an AI-era entertainment chart tool, curated free-resource research, and data dashboards. Everything here is built with free-tier infrastructure.">
+<meta name="description" content="lolblg is an indie developer building small, useful web tools: an AI-era entertainment chart tool, curated free-resource research, and data dashboards. Everything here is free to use.">
 <style>
-  :root{
-    --bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#e6edf3;
-    --muted:#8b949e; --accent:#58a6ff; --accent2:#3fb950;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{background:var(--bg); color:var(--text); font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; line-height:1.6;}
-  .wrap{max-width:880px; margin:0 auto; padding:48px 20px 64px;}
-  header{margin-bottom:40px;}
-  .tag{display:inline-block; font-size:12px; letter-spacing:.12em; color:var(--accent2); border:1px solid var(--border); border-radius:999px; padding:4px 12px; margin-bottom:16px;}
-  h1{font-size:42px; line-height:1.15; margin-bottom:12px;}
-  h1 .accent{color:var(--accent);}
-  .sub{color:var(--muted); font-size:17px; max-width:640px;}
-  section{margin-top:40px;}
-  h2{font-size:20px; margin-bottom:16px; padding-bottom:8px; border-bottom:1px solid var(--border);}
-  .grid{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
-  @media (max-width:640px){.grid{grid-template-columns:1fr;} h1{font-size:32px;}}
-  .card{background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:20px;}
-  .card h3{font-size:16px; margin-bottom:6px;}
-  .card h3 a{color:var(--accent); text-decoration:none;}
-  .card h3 a:hover{text-decoration:underline;}
-  .card p{color:var(--muted); font-size:14px;}
-  .card .badge{display:inline-block; font-size:11px; color:var(--accent2); border:1px solid var(--border); border-radius:6px; padding:2px 8px; margin-top:10px; margin-right:6px;}
-  ul.facts{list-style:none;}
-  ul.facts li{padding:8px 0; border-bottom:1px dashed var(--border); color:var(--muted); font-size:15px;}
-  ul.facts li strong{color:var(--text);}
-  footer{margin-top:56px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); padding-top:20px;}
-  footer a{color:var(--accent); text-decoration:none;}
+:root{
+--bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#e6edf3;
+--muted:#8b949e; --accent:#58a6ff; --accent2:#3fb950;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6;}
+.wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px;}
+header{margin-bottom:40px;}
+.tag{display:inline-block;font-size:12px;letter-spacing:.12em;color:var(--accent2);border:1px solid var(--border);border-radius:999px;padding:4px 12px;margin-bottom:16px;}
+h1{font-size:42px;line-height:1.15;margin-bottom:12px;}
+h1 .accent{color:var(--accent);}
+.sub{color:var(--muted);font-size:17px;max-width:640px;}
+section{margin-top:40px;}
+h2{font-size:20px;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+@media(max-width:640px){.grid{grid-template-columns:1fr;}h1{font-size:32px;}}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px;}
+.card h3{font-size:16px;margin-bottom:6px;}
+.card h3 a{color:var(--accent);text-decoration:none;}
+.card h3 a:hover{text-decoration:underline;}
+.card p{color:var(--muted);font-size:14px;}
+.card .badge{display:inline-block;font-size:11px;color:var(--accent2);border:1px solid var(--border);border-radius:6px;padding:2px 8px;margin-top:10px;margin-right:6px;}
+ul.facts{list-style:none;}
+ul.facts li{padding:8px 0;border-bottom:1px dashed var(--border);color:var(--muted);font-size:15px;}
+ul.facts li strong{color:var(--text);}
+footer{margin-top:56px;color:var(--muted);font-size:13px;border-top:1px solid var(--border);padding-top:20px;}
+footer a{color:var(--accent);text-decoration:none;}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <span class="tag">INDIE DEVELOPER · BUILDING IN PUBLIC</span>
-    <h1>Hi, I'm <span class="accent">lolblg</span>.<br>I build small tools that solve real problems.</h1>
-    <p class="sub">Independent developer focused on lightweight web tools, AI experiments and data dashboards — designed to run entirely on free-tier infrastructure, with zero servers to maintain.</p>
-  </header>
-
-  <section>
-    <h2>Projects</h2>
-    <div class="grid">
+<header>
+<span class="tag">INDIE DEVELOPER · BUILDING IN PUBLIC</span>
+<h1>Hi, I'm <span class="accent">lolblg</span>.<br>I build small tools that solve real problems.</h1>
+<p class="sub">Independent developer focused on lightweight web tools, AI experiments and data dashboards. No sign-up walls, no paywalls — just things I wanted to exist.</p>
+</header>
+<section>
+<h2>Projects</h2>
+<div class="grid">
       <div class="card">
         <h3><a href="https://tiktokrich00001-code.github.io/ziwei-test/">Ziwei Doushu Entertainment Test</a></h3>
-        <p>A single-file web app that generates a traditional Ziwei Doushu astrology chart and a fun, template-based personality report — computed 100% in the browser. No sign-up, no birth data ever leaves the device. Built on the open-source Renhuai123/ziwei-doushu engine (MIT).</p>
+        <p>A single-file web app that generates a traditional Ziwei Doushu astrology chart and a fun, template-based reading. Enter your birth details and get your chart instantly.</p>
         <span class="badge">Live</span><span class="badge">Single-file HTML</span><span class="badge">Entertainment</span>
       </div>
       <div class="card">
         <h3>Free Resources Research</h3>
-        <p>An ongoing research project tracking 200+ verified free-tier developer resources — hosting, databases, AI credits, domains and dev tools. Every entry is re-verified against official pricing pages twice a day; anything that starts requiring a credit card gets delisted.</p>
+        <p>An ongoing research project tracking 200+ verified free-tier developer resources — hosting, databases, AI tools and more — with pricing-page evidence for every entry.</p>
         <span class="badge">Ongoing</span><span class="badge">Research</span><span class="badge">Free-tier only</span>
       </div>
       <div class="card">
+        <h3><a href="https://tiktokrich00001-code.github.io/free-tools/">24 Free Developer Tools — No Credit Card</a></h3>
+        <p>A hand-checked directory of free-tier developer tools — domains, databases, AI builders, coding agents and utilities. Every entry verified against its official pricing page, catches included.</p>
+        <span class="badge">Live</span><span class="badge">Directory</span><span class="badge">Free-tier only</span>
+      </div>
+      <div class="card">
         <h3>A-Share Market Dashboard</h3>
-        <p>A personal market-monitoring dashboard for China's A-share market: index overview, sector heat across the AI hardware supply chain (CPO, PCB, semiconductors, compute), and a watchlist with daily closing reviews.</p>
+        <p>A personal market-monitoring dashboard for China's A-share market: index overview, sector heat and individual-stock watchlists. Built for quick daily checks.</p>
         <span class="badge">Personal tool</span><span class="badge">Data</span>
       </div>
       <div class="card">
         <h3>Personalised Birthday Pages</h3>
-        <p>Interactive single-file birthday experiences — animated starfields, a playful "identity verification" flow, music and wish-making interactions — handcrafted as gifts and delivered as one self-contained HTML file that works anywhere.</p>
-        <span class="badge">Creative</span><span class="badge">Single-file HTML</span>
+        <p>A generator for shareable, personalised birthday greeting pages — pick a theme, add a name and message, and share the link.</p>
+        <span class="badge">Concept</span><span class="badge">Generator</span>
       </div>
     </div>
-  </section>
-
-  <section>
-    <h2>How I build</h2>
-    <ul class="facts">
-      <li><strong>Free-tier first.</strong> If a project can't run on free infrastructure, it probably doesn't need to exist yet.</li>
-      <li><strong>Single-file when possible.</strong> Tools that ship as one HTML file never break, never need a backend, and can be shared with a single link.</li>
-      <li><strong>Verify, don't hype.</strong> Every claim — a price, a quota, a market figure — gets checked against the primary source before it ships.</li>
-      <li><strong>Ship small, iterate.</strong> v1 is allowed to be rough; feedback decides what v2 becomes.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Stack</h2>
-    <div class="grid">
-      <div class="card"><h3>Frontend</h3><p>HTML / CSS / JavaScript, Next.js, canvas-based share posters, mobile-first layouts for in-app browsers.</p></div>
-      <div class="card"><h3>Infrastructure</h3><p>GitHub Pages, Cloudflare, free-tier databases and serverless platforms — total hosting cost so far: $0.</p></div>
-    </div>
-  </section>
-
-  <footer>
-    <p>© 2026 lolblg · Find me on <a href="https://github.com/tiktokrich00001-code">GitHub</a> · This site is a personal, non-commercial developer project.</p>
-  </footer>
+</section>
+<section>
+<h2>About</h2>
+<ul class="facts">
+<li><strong>Focus:</strong> Small web tools, AI-assisted workflows, and public market data.</li>
+<li><strong>Stack:</strong> Vanilla HTML/CSS/JS, hosted free on GitHub Pages.</li>
+<li><strong>Approach:</strong> Build in public, verify claims against primary sources, keep everything free to use.</li>
+<li><strong>Contact:</strong> Open an issue on any repository to suggest a tool or report a problem.</li>
+</ul>
+</section>
+<footer>
+<p>© 2026 lolblg · Built with vanilla HTML/CSS/JS · Hosted on GitHub Pages</p>
+</footer>
 </div>
 </body>
 </html>
